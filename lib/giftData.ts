@@ -16,7 +16,7 @@ export interface GiftData {
 // NEW YEAR GIFT DATA
 // ============================================================
 const defaultGift: GiftData = {
-  senderName: "your love",                            // التوقيع في آخر الرسالة (اختياري)
+  senderName: "sara",                            // التوقيع في آخر الرسالة (اختياري)
   envelopeImage: "/images/envelope-aya.png",          // صورة الظرف
   birthdayImage: "/images/birthday-aya.png",          // صورة الهدية النهائية
   accentColor: "#fbbf24",                             // اللون الذهبي الدافئ المتوافق مع ثيم رأس السنة

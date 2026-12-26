@@ -476,8 +476,8 @@ export default function GiftClient({ data }: Props) {
               <div className="letter-body">{data.message}</div>
               <div className="letter-divider"><span>🎄</span></div>
               <div className="signature">
-                <p>Warmest holiday love,</p>
-                <p>{data.senderName || 'your love'} ❄️</p>
+                <p></p>
+                <p>{data.senderName || 'sara'} ❄️</p>
               </div>
             </div>
           </div>
@@ -654,8 +654,8 @@ export default function GiftClient({ data }: Props) {
               </div>
 
               <div className="player-info">
-                <div className="player-title">Our New Year Song</div>
-                <div className="player-artist">cozy winter melodies for you</div>
+                <div className="player-title">song for you</div>
+                <div className="player-artist"></div>
               </div>
 
               <div className="timeline-container">
